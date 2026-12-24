@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm PixelLoop77
 
-<!--
-**PixelLoop77/PixelLoop77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst · Refactoring my side projects
 
-Here are some ideas to get you started:
+> Sup, I'm a security researcher. Native Italian, learning Portuguese. Mostly Swift & iOS. Into football. Playing with embedded hardware. 🧪 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Python, Go & Rust, TypeScript, React & Node.js, Java & Kotlin, JavaScript & React, Dart
+
+### Curious about
+
+- databases
+- debugging
+- performance
+
+### Right now
+
+- 🧪 Exploring open source
+- 📚 Learning Lua and Bash
+- 🔨 Building a Rust rewrite of something
+
+### Who am I
+
+- 🌱 Learning Korean and Spanish
+- 🗣️ Native Finnish, fluent Hungarian
+- 🔭 Currently building an open-source library
+- 🎯 Interested in databases and debugging
+
+### Beyond code
+
+- Loves yoga
+- Usually outside when the weather cooperates
